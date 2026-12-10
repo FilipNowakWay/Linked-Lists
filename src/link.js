@@ -82,12 +82,9 @@ export class LinkedList {
 
   pop() {
     let poped = this.first;
-    if (this.first !== null && this.first.nextNode !== null) {
+    if (this.first !== null) {
       let newFirst = this.first.nextNode;
       this.first = newFirst;
-      return poped.value;
-    } else if (this.first !== null) {
-      this.first = null;
       return poped.value;
     }
   }
