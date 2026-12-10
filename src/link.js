@@ -98,6 +98,7 @@ export class LinkedList {
       }
       return false;
     }
+    return false;
   }
 
   findIndex(value) {
@@ -112,9 +113,8 @@ export class LinkedList {
           current = current.nextNode;
         }
       }
-    } else {
-      return -1;
-    }
+      if (current === null) return -1;
+    } else return -1;
   }
 
   toString() {
