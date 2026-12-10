@@ -51,8 +51,6 @@ export class LinkedList {
   head() {
     if (this.first !== null) {
       return this.first.value;
-    } else {
-      return;
     }
   }
 
@@ -63,8 +61,6 @@ export class LinkedList {
         current = current.nextNode;
       }
       return current.value;
-    } else {
-      return;
     }
   }
 
@@ -81,18 +77,18 @@ export class LinkedList {
           return current.value;
         }
       }
-    } else {
-      return;
     }
   }
 
   pop() {
+    let poped = this.first;
     if (this.first !== null && this.first.nextNode !== null) {
       let newFirst = this.first.nextNode;
       this.first = newFirst;
-      return this;
-    } else {
-      return;
+      return poped.value;
+    } else if (this.first !== null) {
+      this.first = null;
+      return poped.value;
     }
   }
 
@@ -104,8 +100,6 @@ export class LinkedList {
         current = current.nextNode;
       }
       return false;
-    } else {
-      return;
     }
   }
 
