@@ -5,7 +5,7 @@ class Node {
   }
 }
 
-class LinkedList {
+export class LinkedList {
   constructor(first = null) {
     this.first = first;
   }
@@ -139,28 +139,3 @@ class LinkedList {
     }
   }
 }
-
-const list = new LinkedList();
-
-list.append("Filip");
-list.append("Adam");
-list.append("Ela");
-console.log(list.size());
-list.append("Ola ma kota");
-list.prepend("Jestem Pierwszy!");
-console.log(list.size());
-
-console.log("-----");
-console.log("Head: ", list.head());
-console.log("-----");
-console.log("Tail: ", list.tail());
-console.log("-----");
-console.log("At: ", list.at(2));
-console.log("-----");
-console.log("Pop: ", list.pop());
-console.log("-----");
-console.log("Contains: ", list.contains("Ola ma kota"));
-console.log("Contains: ", list.contains("Jestem Pierwszy!"));
-console.log("-----");
-console.log("FindIndex: ", list.findIndex("Ola ma kota"));
-console.log(list.toString());
